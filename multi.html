@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <script>
+        function btnfind_onclick(){
+            let mn=nummn.value;
+            let res="";
+            for(let i=1; i<21;i++){
+                res+=(i +"x" + mn + "=" + (i*mn))+"\n";
+            }
+            tares.value=res;
+        }
+    </script>
+</head>
+<body>
+    <center>
+    <table border="1"  >
+        <tr>
+            <td>multiplication number</td>
+            <td><input type="number" id="nummn" placeholder="0"/></td>
+        </tr>
+    
+        <tr>
+            <td>result</td>
+            <td><textarea id="tares" rows="20" cols="14" readonly="readonly" style="resize: none;"></textarea></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="cancel" onclick="location.href='multi.html';"/></td>
+            <td><input type="button" value="find" onclick="btnfind_onclick();"/></td>
+        </tr>
+    </table>
+    </center>
+</body>
+</html>

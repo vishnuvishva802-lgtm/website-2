@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculater</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        margin-top: 10%;
+      }
+      td {
+        padding: 0.5rem 1rem;
+      }
+    </style>
+    <script>
+      function btnadd_onclick() {
+        var fno, sno, res;
+        fno = sno = res = 0;
+
+        fno = numfno.value;
+        sno = numsno.value;
+
+        fno = parseFloat(fno);
+        sno = parseFloat(sno);
+
+        res = fno + sno;
+
+        tbxres.value = res;
+      }
+      function btnsub_onclick() {
+        var fno, sno, res;
+        fno = sno = res = 0;
+
+        fno = numfno.value;
+        sno = numsno.value;
+
+        fno = parseFloat(fno);
+        sno = parseFloat(sno);
+
+        res = fno - sno;
+
+        tbxres.value = res;
+      }
+      function btnmult_onclick() {
+        var fno, sno, res;
+        fno = sno = res = 0;
+
+        fno = numfno.value;
+        sno = numsno.value;
+
+        fno = parseFloat(fno);
+        sno = parseFloat(sno);
+
+        res = fno * sno;
+
+        tbxres.value = res;
+      }
+      function btndiv_onclick() {
+        var fno, sno, res;
+        fno = sno = res = 0;
+
+        fno = numfno.value;
+        sno = numsno.value;
+
+        fno = parseFloat(fno);
+        sno = parseFloat(sno);
+
+        res = fno / sno;
+
+        tbxres.value = res;
+      }
+      function btnmod_onclick() {
+        var fno, sno, res;
+        fno = sno = res = 0;
+
+        fno = numfno.value;
+        sno = numsno.value;
+
+        fno = parseFloat(fno);
+        sno = parseFloat(sno);
+
+        res = fno % sno;
+
+        tbxres.value = res;
+      }
+    </script>
+  </head>
+  <body>
+    <center>
+      <table border="1">
+        <tr>
+          <td>First Number</td>
+          <td>
+            <input
+              type="number"
+              placeholder="enter your first no"
+              id="numfno"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Second Number</td>
+          <td>
+            <input
+              type="number"
+              placeholder="enter your second no"
+              id="numsno"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Result</td>
+          <td>
+            <input type="text" placeholder="result" id="tbxres" readonly />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input
+              type="button"
+              value="c"
+              onclick="location.href='cal01.html'"
+            />
+            <input type="button" value="+" onclick="btnadd_onclick();" />
+            <input type="button" value="-" onclick="btnsub_onclick();" />
+          </td>
+          <td>
+            <input type="button" value="*" onclick="btnmult_onclick();" />
+            <input type="button" value="/" onclick="btndiv_onclick();" />
+            <input type="button" value="%" onclick="btnmod_onclick();" />
+          </td>
+        </tr>
+      </table>
+    </center>
+  </body>
+</html>

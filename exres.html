@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+     <style>
+      table {
+        border-collapse: collapse;
+        margin-top: 10%;
+      }
+      td {
+        padding: 0.5rem 1rem;
+      }
+    </style>
+    <script>
+      function btnFind_onclick() {
+        var m1, m2, tot, avg;
+        m1 = m2 = tot = avg = 0;
+
+        m1 = numm1.value;
+        m2 = numm2.value;
+
+        m1 = parseFloat(m1);
+        m2 = parseFloat(m2);
+
+        tot = m1 + m2;
+        avg = tot / 2;
+
+        tbxtot.value = tot;
+        tbxavg.value = avg;
+      }
+    </script>
+  </head>
+  <body>
+   <center>
+    <table border="1">
+      <tr>
+        <td>Roll Number</td>
+        <td><input type="number" placeholder="0" id="numrno" /></td>
+      </tr>
+      <tr>
+        <td>Sdutent Name</td>
+        <td><input type="text" placeholder="Entrt your name" id="tbxsn" /></td>
+      </tr>
+      <tr>
+        <td>Mark 1</td>
+        <td><input type="number" placeholder="0" id="numm1" /></td>
+      </tr>
+      <tr>
+        <td>Mark 2</td>
+        <td><input type="number" placeholder="0" id="numm2" /></td>
+      </tr>
+      <tr>
+        <td>Total</td>
+        <td>
+          <input type="text" readonly="readonly" placeholder="0" id="tbxtot" />
+        </td>
+      </tr>
+      <tr>
+        <td>Avarage</td>
+        <td>
+          <input type="text" readonly="readonly" placeholder="0" id="tbxavg" />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <input
+            type="button"
+            value="Cancel"
+            onclick="location.href='exres.html';"
+          />
+        </td>
+        <td>
+          <input type="button" value="Find" onclick="btnFind_onclick();" />
+        </td>
+      </tr>
+    </table>
+    </center>
+  </body>
+</html>

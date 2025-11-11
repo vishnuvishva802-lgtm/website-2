@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+     <style>
+      table {
+        border-collapse: collapse;
+        margin-top: 10%;
+      }
+      td {
+        padding: 0.5rem 1rem;
+      }
+    </style>
+    <script>
+      function btnFind_onclick() {
+        p = nump.value;
+        n = numn.value;
+        r = num.value;
+
+        var p = parseFloat(p);
+        var n = parseFloat(n);
+        var r = parseFloat(r);
+
+        p = isNaN(p) ? 0 : p;
+        n = isNaN(n) ? 0 : n;
+        r = isNaN(r) ? 0 : r;
+
+        var si = (p * n * r) / 100;
+        nums.value = si;
+      }
+    </script>
+  </head>
+  <body>
+    <center>
+      <h1>simple interset</h1>
+      <table border="1">
+        <tr>
+          <td>priniple</td>
+          <td><input type="number" id="nump" /></td>
+        </tr>
+        <tr>
+          <td>No of month</td>
+          <td><input type="number" id="numn" /></td>
+        </tr>
+        <tr>
+          <td>Rate of interest</td>
+          <td><input type="number" id="numr" /></td>
+        </tr>
+        <tr>
+          <td>Simple interest</td>
+          <td><input type="number" readonly="readonly" id="nums" /></td>
+        </tr>
+        <tr>
+          <td>
+            <input
+              type="button"
+              value="cancel"
+              onclick="location.href='si.html';"
+            />
+          </td>
+          <td>
+            <input type="button" value="Find" onclick="btnFind_onclick();" />
+          </td>
+        </tr>
+      </table>
+    </center>
+  </body>
+</html>
